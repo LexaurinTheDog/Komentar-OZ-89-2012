@@ -1251,7 +1251,7 @@ Není-li známo místo smrti, má se za to, že nastala v místě nálezu těla;
 
 § 29 upravuje **změnu pohlaví** člověka (tranzice). Je to **jeden z nejdiskutovanějších paragrafů OZ** — v letech 2022—2025 probíhala intenzivní debata o (ne)ústavnosti požadavku **chirurgické změny** pohlaví pro úřední změnu zápisu v matrice.
 
-**Klíčový moment změny** (odst. 1): den uvedený v lékařském potvrzení. Tradičně je to den po dokončení chirurgické přeměny (gender confirming surgery). Po nálezu ÚS Pl. ÚS 7/22 (rok 2024) ovšem požadavek chirurgické sterilizace **odpadl** — již jen identifikace v souladu s pohlavím, posouzená lékařem.
+**Klíčový moment změny** (odst. 1): den uvedený v lékařském potvrzení. Tradičně je to den po dokončení chirurgické přeměny (gender confirming surgery). Po nálezu ÚS Pl. ÚS 52/23 (rok 2024) ovšem požadavek chirurgické sterilizace **odpadl** — již jen identifikace v souladu s pohlavím, posouzená lékařem.
 
 **Účinky** (odst. 2):
 - **Zachování osobního stavu** — kontinuita identity. Změna pohlaví nezakládá novou osobu; rodný list se mění, ale prafty a povinnosti pokračují.
@@ -1262,7 +1262,7 @@ Není-li známo místo smrti, má se za to, že nastala v místě nálezu těla;
 **Vazba:**
 - ZŘS § 60—61a (řízení o povolení změny pohlaví);
 - Zákon č. 301/2000 Sb. o matrikách (§ 17a a násl. — změna jména po změně pohlaví — zjednodušený postup);
-- ÚS Pl. ÚS 7/22 — sterilizační požadavek protiústavní.
+- ÚS Pl. ÚS 52/23 — sterilizační požadavek protiústavní (věta první § 29 odst. 1 zrušena uplynutím 30. 6. 2025).
 
 **Důvodová zpráva (sněmovní tisk 362, k § 29 návrhu — dnešní § 29):**
 

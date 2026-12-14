@@ -2381,7 +2381,7 @@ Při svévolném nebo škodolibém poškození věci se hradí i cena zvláštn�
 > - Vojtek, P., Bezouška, P.: *Odpovědnost za škodu v OZ.* Wolters Kluwer;
 > - Tichý, L., Hrádek, J.: *Deliktní právo.* Wolters Kluwer;
 > - **Metodika NS Cpjn 14/2014** — bolestné a ZSU (klíčová pro praxi);
-> - **NS sp. zn. 25 Cdo 4847/2018** — k újmě za smrt blízké osoby (zvýšení horizontu);
-> - **NS sp. zn. 25 Cdo 3892/2019** — k odpovědnosti za škodu z provozu vozidla;
-> - **ÚS sp. zn. III. ÚS 2123/22** — k ústavněprávní rovině náhrady nemajetkové újmy;
-> - **NS sp. zn. 23 Cdo 2178/2018** — k odpovědnosti za vadu výrobku.
+> - **NS sp. zn. 25 Cdo 894/2018** — k újmě za smrt blízké osoby (kritéria a základní částka náhrady);
+> - **NS sp. zn. 25 Cdo 154/2023** — k odpovědnosti za škodu z provozu dopravního prostředku;
+> - **ÚS sp. zn. I. ÚS 2844/14** — k ústavněprávní rovině náhrady nemajetkové újmy;
+> - **NS sp. zn. 25 Cdo 2675/2017** — k odpovědnosti za vadu výrobku.

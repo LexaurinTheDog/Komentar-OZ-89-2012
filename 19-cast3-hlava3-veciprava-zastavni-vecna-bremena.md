@@ -5089,7 +5089,7 @@ Zadržovací právo zaniká zánikem dluhu či věci, vzdáním se, trvalou ztr�
 ---
 
 > **Poznámka k judikatuře**: K věcným právům k cizí věci existuje rozsáhlá judikatura. Klíčové linie:
-> - **Právo stavby** — vzhledem k obnovení institutu k 1. 1. 2014 je judikatury ještě poměrně málo; významný je rozsudek NS sp. zn. 26 Cdo 2497/2019 k poměrům při zániku;
+> - **Právo stavby** — vzhledem k obnovení institutu k 1. 1. 2014 je judikatury ještě poměrně málo; k poměrům při zániku práva stavby (zřízeného ještě podle zák. č. 86/1912 ř. z.) viz usnesení NS sp. zn. 22 Cdo 3208/2011 (stavba po zániku připadá vlastníku pozemku);
 > - **Služebnosti** — bohatá judikatura k *nezbytné cestě* (§ 1029 — souvisí), k vydržení (§ 1260 + § 1091);
 > - **Zástavní právo** — judikatura NS k výkonu, ochraně dobré víry, prioritě;
 > - **Zadržovací právo** — opakovaně judikatura k *kompenzaci* a vztahu k započtení (R 33/2010).

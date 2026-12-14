@@ -4937,8 +4937,8 @@ Vadu zájezdu je třeba vytknout bez zbytečného odkladu (lze i přes delegáta
 > - Polčák, R.: *Internetové právo.* C. H. Beck — licence v IT;
 > - Šustek, P., Holčapek, T.: *Zdravotnické právo.* Wolters Kluwer — péče o zdraví;
 > - Marek, K.: *Smluvní obchodní právo.* C. H. Beck — obchodní typy;
-> - **NS sp. zn. 23 Cdo 2778/2018** — k licenční smlouvě a podlicencím;
-> - **NS sp. zn. 23 Cdo 4267/2019** — k smlouvě o péči o zdraví, lege artis;
-> - **NS sp. zn. 23 Cdo 4847/2018** — k vadám díla u staveb (§ 2629);
+> - **NS sp. zn. 27 Cdo 2857/2019** — k licenci k dílu vytvořenému na objednávku a podlicencím;
+> - **NS sp. zn. 25 Cdo 3100/2021** — k smlouvě o péči o zdraví, poučení pacienta a lege artis;
+> - **NS sp. zn. 25 Cdo 292/2024** — k vadám díla u staveb (§ 2629);
 > - **SDEU C-200/19 *INA-Industria*** — k zájezdu po PTD směrnici;
-> - **ÚS sp. zn. III. ÚS 2123/22** — k informovanému souhlasu a odpovědnosti lékaře.
+> - **ÚS sp. zn. III. ÚS 2480/20** — k informovanému souhlasu a odpovědnosti poskytovatele zdravotní péče.

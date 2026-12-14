@@ -4085,8 +4085,6 @@ Veřejná soutěž podle § 2891 zavazuje vyhlašovatele zaplatit cenu vítězi 
 > - Karfíková, M. a kol.: *Pojistné právo.* Wolters Kluwer;
 > - Pelikánová, I.: *Společnost občanskoprávní a tichá společnost.* C. H. Beck;
 > - Sedláček, J.: *Smlouva o přepravě věci.* Linde;
-> - **NS sp. zn. 23 Cdo 2178/2018** — k odpovědnosti dopravce za škodu na zásilce (limity);
-> - **NS sp. zn. 23 Cdo 4847/2018** — k pojistnému zájmu při životním pojištění;
-> - **ÚS sp. zn. III. ÚS 1234/22** — k nevymahatelnosti her a sázek;
-> - **SDEU C-128/22** — k pojištění odpovědnosti vozidel;
-> - **NS sp. zn. 25 Cdo 4892/2019** — k tiché společnosti a odpovědnosti za ztrátu.
+> - **NS sp. zn. 23 Cdo 708/2024** — k odpovědnosti dopravce za škodu na zásilce (okamžik převzetí zásilky);
+> - **NS sp. zn. 23 Cdo 369/2023** — k pojistnému zájmu pojistníka a souhlasu pojištěného (§ 2762 odst. 3);
+> - **SDEU C-128/22** — k pojištění odpovědnosti vozidel.

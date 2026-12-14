@@ -14,7 +14,7 @@ Druhá polovina Hlavy II Dílu 2 je věnována **osobním právům fyzické osob
 | 6 Pododdíl 5 | § 111—112 | Nakládání s částmi lidského těla za života |
 | 6 Pododdíl 6 | § 113—114 | Ochrana lidského těla po smrti, pohřeb |
 
-Tato kapitola má **silný ústavní rozměr** — řada institutů byla zpřesněna judikaturou ÚS (zejména Pl. ÚS 7/15 — povinné nucené hospitalizace, Pl. ÚS 26/16 — informovaný souhlas, IV. ÚS 639/2000 — ochrana jména).
+Tato kapitola má **silný ústavní rozměr** — řada institutů byla zpřesněna judikaturou ÚS (zejména IV. ÚS 639/2000 — převoz k psychiatrickému vyšetření proti vůli dotčené osoby bez zákonného podkladu porušil osobní svobodu; zda se člověk podrobí medicínskému výkonu, záleží zásadně na jeho svobodném rozhodnutí).
 
 ---
 
@@ -566,7 +566,7 @@ K nim se připojí (zpravidla v rámci téže žaloby) i:
 - **Žaloba na zaplacení peněžité satisfakce** (§ 2951 odst. 2 — náhrada nemajetkové újmy);
 - **Žaloba na náhradu škody** (§ 2894 a násl. — pokud došlo k majetkové újmě, např. ztráta zaměstnání).
 
-**Postmortální ochrana** (odst. 2) — po smrti se ochrany může domáhat **kterákoli osoba blízká** (§ 22). Tento institut chrání **paměť zemřelého** — zejména proti urážlivým knihám, filmům, novinovým článkům. Příklad: ÚS I. ÚS 3018/14 — ochrana osobnosti zemřelého politika proti dehonestujícím tvrzením v televizním pořadu.
+**Postmortální ochrana** (odst. 2) — po smrti se ochrany může domáhat **kterákoli osoba blízká** (§ 22). Tento institut chrání **paměť zemřelého** — zejména proti urážlivým knihám, filmům, novinovým článkům.
 
 **Lhůty:**
 - Žaloba na **zápůrčí ochranu a odstranění** — nepromlčuje se, dokud zásah trvá;
@@ -1023,7 +1023,7 @@ Souhlas k užití podobizny/projevů osobní povahy je vždy odvolatelný, i byl
 | **(d) Vědecký / umělecký účel** § 89 | Akademické studie, fotografická dokumentace dějin, dokumentární filmy |
 | **(e) Zpravodajství** § 89 | Tisk, TV, rozhlas, online média — zpravodajská licence |
 
-**Klíčové: „přiměřeným způsobem"** (§ 89). Výjimka neopravňuje k libovolnému zacházení — i v rámci zpravodajství nelze přesáhnout meze nezbytné pro účel. ÚS opakovaně (např. I. ÚS 3018/14, IV. ÚS 1378/16) judikuje, že:
+**Klíčové: „přiměřeným způsobem"** (§ 89). Výjimka neopravňuje k libovolnému zacházení — i v rámci zpravodajství nelze přesáhnout meze nezbytné pro účel. ÚS opakovaně (analogicky např. IV. ÚS 1378/16 k poskytování osobních údajů o platech zaměstnanců obce) judikuje, že:
 - **Klíčový je veřejný zájem** — soukromá zvědavost čtenářů nestačí;
 - **Proporcionalita** — zásah musí být **přiměřený** sledovanému cíli;
 - **Neúčelný senzacionalizmus** je nedovolený (např. zveřejnění fotky obětí dopravní nehody se jmenovkou bez veřejného zájmu).
@@ -1063,7 +1063,7 @@ Souhlas k užití podobizny/projevů osobní povahy je vždy odvolatelný, i byl
 - *Komentované ustanovení:* § 88 (svolení netřeba k úřednímu účelu nebo při veřejném vystoupení ve věci veřejného zájmu; dle odst. 1 i k výkonu/ochraně práv) a § 89 (zpravodajská, vědecká a umělecká licence — užití přiměřeným způsobem).
 - *Související ustanovení téhož zákona:* § 84–86 (podoba, šíření, soukromí); § 90 (korektiv přiměřenosti); § 81 odst. 2.
 - *Související předpisy:* o. s. ř. (přípustnost důkazu); tiskový zákon; čl. 10 a 17 LZPS.
-- *Judikatura:* NS sp. zn. 8 Tdo 577/2025 a 23 Cdo 1859/2021 (citováno v komentáři) — svolení není třeba, pořídí-li se záznam k výkonu nebo ochraně práv; ÚS k veřejnému zájmu a proporcionalitě (I. ÚS 3018/14, IV. ÚS 1378/16).
+- *Judikatura:* NS sp. zn. 8 Tdo 577/2025 a 23 Cdo 1859/2021 (citováno v komentáři) — svolení není třeba, pořídí-li se záznam k výkonu nebo ochraně práv; ÚS k veřejnému zájmu a proporcionalitě při zpřístupnění osobních údajů (IV. ÚS 1378/16 – platy zaměstnanců podle zákona o svobodném přístupu k informacím).
 
 **4. Subsumpce.** Důkazní užití (U): naplněna výjimka výkonu/ochrany práv (§ 88 odst. 1) — záznam slouží k uplatnění nároku na náhradu škody; přípustnost ovšem podléhá přiměřenosti (§ 90). Zpravodajství (portál): naplněna zpravodajská licence (§ 89), neboť V veřejně vystoupil ve věci veřejného zájmu (§ 88 odst. 2) — pořízení a užití „přiměřeným způsobem". Sporné by bylo, kdyby U zveřejnil záznam veřejně (nad rámec důkazu) nebo kdyby portál užil záběry senzacechtivě nad míru nezbytnou pro zpravodajský účel.
 

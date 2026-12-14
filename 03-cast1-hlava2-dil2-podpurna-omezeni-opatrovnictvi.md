@@ -13,7 +13,7 @@ Tato kapitola pokrývá tři vzájemně související soubory institutů, které
 
 **Klíčový princip celé této úpravy:** **subsidiarita omezení svéprávnosti** (§ 55 odst. 2). Soud může omezit svéprávnost **jen tehdy**, pokud nepostačí mírnější opatření. OZ proto staví **gradient od nejmírnějších k nejtvrdším řešením**: (a) předběžné prohlášení (autonomní volba dosud svéprávné osoby), (b) smlouva o nápomoci s podpůrcem, (c) zastoupení členem domácnosti, (d) opatrovnictví bez omezení svéprávnosti, (e) až nejtvrdší — omezení svéprávnosti s opatrovnictvím.
 
-Tento postup je v souladu s **Úmluvou OSN o právech osob se zdravotním postižením** (čl. 12 — uznání právní subjektivity a podpora při výkonu způsobilosti) a s **judikaturou ÚS** (zejména Pl. ÚS 43/10, Pl. ÚS 7/15 — omezení svéprávnosti musí být *ultima ratio*).
+Tento postup je v souladu s **Úmluvou OSN o právech osob se zdravotním postižením** (čl. 12 — uznání právní subjektivity a podpora při výkonu způsobilosti) a s **judikaturou ÚS** (zejména nález I. ÚS 557/09 — omezení svéprávnosti musí být vždy prostředkem nejkrajnějším, *ultima ratio*).
 
 ---
 
@@ -125,7 +125,7 @@ Tento postup je v souladu s **Úmluvou OSN o právech osob se zdravotním posti�
 - *Komentované ustanovení:* § 38 — člověk může v očekávání vlastní nezpůsobilosti předem rozhodnout o způsobu správy záležitostí, o správci nebo o osobě opatrovníka.
 - *Související ustanovení téhož zákona:* § 62 (soud při výběru opatrovníka přihlédne k přáním opatrovance), § 469 odst. 2 (opatrovník jedná ve shodě s přáními opatrovance), § 43 (změna okolností umožňuje prohlášení změnit či zrušit).
 - *Související předpisy:* čl. 12 Úmluvy OSN o právech osob se zdravotním postižením (podpora při výkonu způsobilosti); § 466 a násl. ZŘS.
-- *Judikatura:* IV. ÚS 2358/13 (k posuzování pravděpodobnosti absence kognitivních a volních schopností); obecně judikatura ÚS k *ultima ratio* omezení svéprávnosti (Pl. ÚS 43/10, Pl. ÚS 7/15).
+- *Judikatura:* IV. ÚS 2358/13 (k posuzování pravděpodobnosti absence kognitivních a volních schopností); obecně judikatura ÚS k *ultima ratio* omezení svéprávnosti (I. ÚS 557/09).
 
 **4. Subsumpce.** Paní H. byla v době sepsání prohlášení svéprávná (znak „v očekávání vlastní nezpůsobilosti"). Prohlášení pokrývá dvě ze tří variant § 38 — způsob správy i osobu opatrovníka. Vůle je jednoznačně projevena. Sporné může být jen to, zda mezitím nenastala podstatná změna okolností (§ 43), která by odůvodnila odchýlení.
 
@@ -1060,7 +1060,7 @@ Před 1. 1. 2014 OZ 40/1964 Sb. znal dva tvrdé instituty:
 - **Zbavení způsobilosti k právním úkonům** — totální výmaz svéprávnosti;
 - **Omezení způsobilosti k právním úkonům** — částečné omezení.
 
-Soudy je aplikovaly velmi často a šablonovitě, čímž **vyřazovaly desetitisíce lidí ze soukromoprávního styku**. ÚS v rozsudku **Pl. ÚS 43/10** (rok 2013) konstatoval, že institut **zbavení způsobilosti** je **protiústavní** — odporuje čl. 5 LZPS (právní subjektivita) a Úmluvě OSN o právech osob se zdravotním postižením.
+Soudy je aplikovaly velmi často a šablonovitě, čímž **vyřazovaly desetitisíce lidí ze soukromoprávního styku**. ÚS v nálezu **I. ÚS 557/09** (2009) označil institut **zbavení způsobilosti** za **ústavně značně problematický** relikt starého režimu a omezení způsobilosti za prostředek nejkrajnější (čl. 5 a čl. 10 odst. 1 LZPS).
 
 > 📎 **Doslovné znění — čl. 5 Listiny základních práv a svobod (usnesení č. 2/1993 Sb.):**
 > Každý je způsobilý mít práva.
@@ -1169,7 +1169,7 @@ OZ 2014 zbavení svéprávnosti **zcela zrušil** a ponechal jen **omezení své
 - *Komentované ustanovení:* § 55 odst. 1 (omezení jen v zájmu člověka, po zhlédnutí, s uznáním práv a jedinečnosti, s důkladným posouzením rozsahu a stupně neschopnosti), § 55 odst. 2 (omezit lze jen, hrozila-li by jinak závažná újma a nepostačí-li mírnější a méně omezující opatření).
 - *Související ustanovení téhož zákona:* § 38 (předběžné prohlášení), § 45 (nápomoc), § 49 (zastoupení členem domácnosti), § 57 (rozsah a trvalost poruchy), § 59 (časové omezení), § 469 a násl. (opatrovnictví bez omezení svéprávnosti).
 - *Související předpisy:* čl. 5 a 10 Listiny; čl. 12 Úmluvy OSN o právech osob se zdravotním postižením; § 34—43 ZŘS.
-- *Judikatura:* ÚS III. ÚS 53/24 (zákaz omezení ve větším rozsahu, než vyžaduje ochrana zájmů posuzovaného); Pl. ÚS 43/10 a Pl. ÚS 7/15 (omezení svéprávnosti jako *ultima ratio*); NS 24 Cdo 1569/2022 (povinnost zvážit mírnější opatření § 45 a násl.).
+- *Judikatura:* ÚS III. ÚS 53/24 (zákaz omezení ve větším rozsahu, než vyžaduje ochrana zájmů posuzovaného); I. ÚS 557/09 (omezení svéprávnosti jako *ultima ratio*); NS 24 Cdo 1569/2022 (povinnost zvážit mírnější opatření § 45 a násl.).
 
 **4. Subsumpce.** Pan V. má duševní poruchu, ale s podporou zvládá běžný život; riziko se týká úzkého výseku (nevýhodné spotřebitelské smlouvy). Test § 55 odst. 2 vyžaduje (a) hrozbu závažné újmy a (b) nedostatečnost mírnějších opatření. Soud musí zkoumat, zda nepostačí předběžné prohlášení, smlouva o nápomoci, zastoupení členem domácnosti či opatrovnictví bez omezení svéprávnosti. Plošné omezení „ve všech majetkových záležitostech" by bylo nepřiměřené stupni a rozsahu neschopnosti (odst. 1) a porušilo by zásadu minimalizace zásahu (III. ÚS 53/24).
 

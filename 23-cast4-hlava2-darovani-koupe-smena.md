@@ -2830,8 +2830,8 @@ Vypůjčitel nese obvyklé náklady užívání sám, na mimořádné náklady m
 > - Tichý, L., Pipková, P., Balarin, J.: *Spotřebitelská smlouva — Komentář.* C. H. Beck;
 > - Selucká, M. a kol.: *Koupě a prodej v novém OZ.* Wolters Kluwer;
 > - Šajdler, J.: *Smluvní typy v OZ.* Linde;
-> - **NS sp. zn. 33 Cdo 4347/2019** — k odvolání daru pro nevděk;
-> - **NS sp. zn. 23 Cdo 3789/2018** — k vadám u koupě nemovitosti;
-> - **NS sp. zn. 33 Cdo 1827/2020** — k předkupnímu právu spoluvlastníků;
+> - **NS sp. zn. 33 Cdo 1794/2018** — k odvolání daru pro nevděk;
+> - **NS sp. zn. 23 Cdo 506/2025** — k vadám u koupě nemovitosti;
+> - **NS sp. zn. 22 Cdo 1738/2019** — k předkupnímu právu spoluvlastníků;
 > - **SDEU C-65/22 *Hulík*** — k vadám zboží podle sm. 2019/771;
 > - **SDEU C-247/17** — ke spotřebitelské koupi a hierarchii nároků.
