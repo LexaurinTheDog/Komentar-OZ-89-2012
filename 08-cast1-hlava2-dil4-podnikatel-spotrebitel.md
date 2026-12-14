@@ -1325,8 +1325,7 @@ Zástupce nesmí bez souhlasu podnikatele konkurovat v oboru obchodního závodu
   - § 2235—2301 — nájem bytu (silná ochrana nájemce).
 
 **Judikatura:**
-- NS 23 Cdo 4136/2018 — § 433 použit pro výklad smlouvy mezi velkým dodavatelem a malou rodinnou firmou; soud uznal pozici malé firmy jako „slabší strany v hospodářském styku";
-- NS 23 Cdo 1985/2020 — odlišení podnikatele jednajícího v rámci své činnosti (rovný partner) vs. mimo ni (slabší strana).
+- NS 23 ICdo 56/2019 — slabší stranou ve smyslu § 433 může být i podnikatel (fyzická osoba) jednající v rámci své podnikatelské činnosti; korektiv dobrých mravů se uplatní i ve vztazích mezi podnikateli.
 
 **Důvodová zpráva:** společná pasáž tisku 362 „K § 422 až 428“ (dnešní § 429—435) — viz § 429.
 

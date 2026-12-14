@@ -485,7 +485,7 @@ Příklad: smlouva s účinností od 1. 1. 2027 — počáteční doba; pojišt�
 
 **§ 554 — Nepřihlíží se**: ke zdánlivému jednání **nepřihlíží ani soud bez návrhu** — nejsou to subjektivní práva ke vznesení námitek (jako u neplatnosti), ale **objektivní nedostatek samotné existence**.
 
-**Vztah zdánlivosti a neplatnosti**: judikatura NS (např. NS 30 Cdo 2218/2020) tříbí rozdíl — chybí-li podstatná náležitost právního jednání tak, že **vůbec nelze hovořit o aktu vůle**, je to zdánlivost; pokud je akt vůle, ale **vadný** (např. proti zákonu), je to neplatnost.
+**Vztah zdánlivosti a neplatnosti**: judikatura NS (např. NS 33 Cdo 2338/2020) tříbí rozdíl — chybí-li podstatná náležitost právního jednání tak, že **vůbec nelze hovořit o aktu vůle**, je to zdánlivost; pokud je akt vůle, ale **vadný** (např. proti zákonu), je to neplatnost.
 
 **Důvodová zpráva:** společná pasáž tisku 362 „K § 537 až 546“ (dnešní § 545—554) — viz § 545.
 

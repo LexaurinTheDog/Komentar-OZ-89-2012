@@ -5187,9 +5187,9 @@ Dohodou o srážkách ze mzdy lze zajistit dluh; nejde-li o právo zaměstnavate
 > - Pelikánová, I., Pelikán, R.: *Občanský zákoník — Komentář.* Wolters Kluwer;
 > - Eliáš, K. a kol.: *Důvodová zpráva k OZ* — zejména k obecné části závazků;
 > - **NS R 38/2017** — k předsmluvní odpovědnosti (zmaření jednání);
-> - **NS sp. zn. 23 Cdo 2778/2017** — k moderaci smluvní pokuty;
+> - **NS sp. zn. 31 Cdo 2273/2022** — k moderaci smluvní pokuty;
 > - **ÚS sp. zn. III. ÚS 596/19** — k nepřiměřeným klauzulím ve spotřebitelských smlouvách;
-> - **NS sp. zn. 33 Cdo 2782/2019** — k 14dennímu odstoupení od distančních smluv;
+> - **NS sp. zn. 33 Cdo 79/2024** — k 14dennímu odstoupení od distančních smluv;
 > - **SDEU C-118/17 Dunai** — k zneužívajícím klauzulím (interpretační vlivy na § 1813 OZ).
 
 **Důvodová zpráva (sněmovní tisk 362, k § 2029 a 2030 návrhu — dnešní § 2053—2054):**

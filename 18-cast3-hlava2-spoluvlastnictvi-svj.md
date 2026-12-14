@@ -987,7 +987,7 @@ S vlastnictvím přecházejí práva a povinnosti s věcí spojené (§ 1106); z
 > (srov. *Faldyna, F. et al.* Obchodní zákoník s komentářem. II. díl. 1.
 > vydání. Praha: Codex, s. 332). Otázkou ústavní konformity nabytí
 > vlastnického práva od neoprávněného se zabýval Ústavní soud (usnesení
-> sp. zn. IV ÚS 112/01 z 28. 8. 2001 a nálezy sp. zn. I. ÚS 437/92 z 26.
+> sp. zn. IV ÚS 112/01 z 28. 8. 2001 a nálezy sp. zn. I. ÚS 437/02 z 26.
 > 8. 2003 a č. 452/2006 Sb.). Zejména v posledním z uvedených nálezů
 > dospěl Ústavní soud k závěru, že § 446 obchodního zákoníku „plně
 > odpovídá kautelám plynoucím z principu proporcionality". Z hlediska čl.

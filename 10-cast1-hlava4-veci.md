@@ -831,7 +831,7 @@ Lidské tělo a jeho části nejsou věcí ani po oddělení; chrání to lidsko
 
 **Nehmotná věc** (*res incorporales*):
 - **Práva** s povahou věci (pohledávky, věcná práva, autorská práva, ochranné známky, patenty);
-- **Jiné** věci bez hmotné podstaty (např. doménová jména, kryptoaktiva — k těm se rozsáhle hovoří v rozhodnutí ÚS Pl. ÚS 47/22).
+- **Jiné** věci bez hmotné podstaty (např. doménová jména, kryptoaktiva).
 
 **Praktický význam:**
 - **Vlastnictví nehmotných věcí** — možné, ale s **omezeným režimem** (např. nelze fyzicky držet, převést z místa na místo);

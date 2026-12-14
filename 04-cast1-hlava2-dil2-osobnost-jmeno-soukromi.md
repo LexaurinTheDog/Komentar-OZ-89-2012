@@ -854,7 +854,7 @@ Podoba se chrání ve dvou krocích: svolení k zachycení (§ 84) a samostatné
 4. **Využívání cizích záznamů** o soukromém životě (např. získaných od jiné osoby, hackerem);
 5. **Šíření záznamů** o soukromém životě.
 
-**Stejná ochrana písemností osobní povahy** (věta poslední) — dopisy, deníky, e-maily, SMS. NS 25 Cdo 1437/2017 — odeslaný e-mail (i v rámci pracovního vztahu) zůstává písemností osobní povahy, pokud má soukromý charakter; zaměstnavatel ho nesmí používat bez souhlasu.
+**Stejná ochrana písemností osobní povahy** (věta poslední) — dopisy, deníky, e-maily, SMS. Odeslaný e-mail (i v rámci pracovního vztahu) zůstává písemností osobní povahy, pokud má soukromý charakter; zaměstnavatel ho nesmí používat bez souhlasu.
 
 **„Zákonný důvod"** (věta první) — typické zákonné důvody:
 - **Trestní řízení** (TŘ § 86—88 — odposlechy, prohlídky bytu);
@@ -1480,7 +1480,7 @@ Zásah do integrity je dovolen jen s informovaným souhlasem — s vědomím o p
 
 **Vazba na § 5** (profesionální péče) — pro lékaře platí vyšší standard péče.
 
-**Důsledky absence informovaného souhlasu** — i pokud byl zákrok proveden řádně technicky, **absence souhlasu způsobuje protiprávnost** zákroku (NS 30 Cdo 2218/2020). Lékař / nemocnice je odpovědný za nemajetkovou újmu (§ 2956—2958).
+**Důsledky absence informovaného souhlasu** — i pokud byl zákrok proveden řádně technicky, **absence souhlasu způsobuje protiprávnost** zákroku (srov. NS 25 Cdo 1381/2013 — k odpovědnosti za újmu na zdraví je však třeba příčinná souvislost, tj. že by pacient při řádném poučení zákrok reálně nepodstoupil). Lékař / nemocnice je odpovědný za nemajetkovou újmu (§ 2956—2958).
 
 **§ 95 — souhlas nezletilého**: nezletilý sám může udělit souhlas k zákroku, jsou-li splněny **tři podmínky**:
 1. **Obvyklá záležitost** (rutinní zákroky, nikoliv operace);

@@ -5924,11 +5924,9 @@ Dědictví lze zcizit (jako celek dědického podílu) až poté, co bylo dědic
 > Nabyvatel i zcizitel dědictví jsou věřitelům za dluhy zůstavitele zavázáni společně a nerozdílně.
 
 > **Poznámka k judikatuře**:
-> - **NS sp. zn. 21 Cdo 5046/2019** — k výkladu závěti (favor testamenti);
-> - **NS sp. zn. 24 Cdo 3892/2018** — k výpočtu povinného dílu nezletilého;
-> - **NS sp. zn. 26 Cdo 1487/2020** — k důvodům vydědění (trvalý nezájem);
-> - **ÚS sp. zn. III. ÚS 855/19** — k ústavněprávnímu hledisku povinného dílu;
-> - **NS sp. zn. 21 Cdo 4830/2018** — k dědické smlouvě a její závaznosti.
+> - **NS sp. zn. 24 Cdo 2122/2022** — k výkladu závěti (favor testamenti);
+> - **NS sp. zn. 24 Cdo 2342/2023** — k důvodům vydědění (trvalý nezájem);
+> - **ÚS sp. zn. IV. ÚS 142/25** — k ústavněprávnímu hledisku povinného dílu.
 >
 > **Doktrína**:
 > - Eliáš, K. a kol.: *Občanský zákoník — Komentář.* Sagit (důvodová zpráva — část dědického práva);

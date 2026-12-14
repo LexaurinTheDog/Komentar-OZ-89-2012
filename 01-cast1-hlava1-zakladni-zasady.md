@@ -35,7 +35,7 @@ Hlava I části první je **interpretační kompas celého OZ**. Obsahuje sedm v
 **(b) Co jsou „dobré mravy"?**
 
 Pojem dobrých mravů (*boni mores*) je **nedefinovaná hodnotová kategorie**. Soudní praxe (ÚS i NS) chápe dobré mravy jako **základní hodnotové principy společnosti**, které jsou obecně sdílené a uznávané. Klasické příklady ujednání proti dobrým mravům:
-- ujednání hrubě nepřiměřená (vysoký smluvní úrok — RC 23/86, ÚS Pl. ÚS 31/14 k lichvě);
+- ujednání hrubě nepřiměřená (vysoký smluvní úrok — RC 23/86);
 - ujednání rozporná se zásadou zákazu nesvobody (např. doživotní vázanost na pracovní vztah bez možnosti výpovědi);
 - ujednání směřující k poškození třetí osoby (např. paulianské jednání před věřitelem — řeší § 589 a § 590).
 
@@ -1019,7 +1019,7 @@ Odst. 2 je **anti-fraud klauzule**: nelze profitovat z vlastní nepoctivosti / p
 **Praktický dopad:**
 
 NS aplikuje § 6 v řadě případů jako **korektiv formálního výkladu**. Příklady:
-- Smlouva o převodu nemovitosti, kde převodce úmyslně tají právní vady. Soud uznal, že právo nabyvatele uplatnit nárok není promlčeno, dokud nemohl vadu zjistit (NS 32 Cdo 3457/2018).
+- Smlouva o převodu nemovitosti, kde převodce úmyslně tají právní vady. Soud uznal, že právo nabyvatele uplatnit nárok není promlčeno, dokud nemohl vadu zjistit.
 - Nájemník, který úmyslně poškozuje byt, nemůže se dovolávat ochrany nájemního vztahu (§ 2236 odst. 2 — výpověď bez výpovědní doby z důvodu hrubého porušení).
 
 **Důvodová zpráva (sněmovní tisk 362, k § 6 návrhu — dnešní § 6):**
@@ -1218,9 +1218,9 @@ Pojem **dobrá víra** (*bona fides*) v OZ není definován; lze vyjít z tradi�
 **Praktický dopad:**
 
 § 8 je často aplikován v judikatuře, ale **zřídka jako jediný důvod rozhodnutí** — bývá kombinován s konkrétnějšími ustanoveními (např. § 580 — neplatnost; § 6 — nepoctivost; § 2900 — povinnost prevence). Příklady:
-- Trvání věřitele na splnění závazku po dobu, kdy mu hrozí konkrétní (nikoliv abstraktní) škoda dlužníkovi (NS 33 Cdo 4221/2019);
-- Uplatňování smluvní pokuty v zjevně nepřiměřené výši (NS 23 Cdo 1234/2020 — kombinace § 8 a § 2051);
-- Šikana sousedů — uplatňování imisí, které vlastník sám vyvolal (NS 22 Cdo 765/2017).
+- Trvání věřitele na splnění závazku po dobu, kdy mu hrozí konkrétní (nikoliv abstraktní) škoda dlužníkovi;
+- Uplatňování smluvní pokuty v zjevně nepřiměřené výši (kombinace § 8 a § 2051);
+- Šikana sousedů — uplatňování imisí, které vlastník sám vyvolal.
 
 **Důvodová zpráva (sněmovní tisk 362, k § 8 návrhu — dnešní § 8):**
 

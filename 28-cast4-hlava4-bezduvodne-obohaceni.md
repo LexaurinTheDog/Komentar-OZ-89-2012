@@ -1492,8 +1492,4 @@ Paragraf 3014 (princip *contributio*, obdoba „obecné havárie") rozkládá n�
 > - Telec, I.: *Bezdůvodné obohacení v OZ.* Wolters Kluwer;
 > - Bezouška, P.: *Závazky z deliktů a jiných právních důvodů.* Linde;
 > - Kindl, J.: *Restituce a bezdůvodné obohacení.* C. H. Beck;
-> - **NS sp. zn. 23 Cdo 2778/2017** — k vrácení plnění z neplatné smlouvy;
-> - **NS sp. zn. 28 Cdo 4827/2019** — k bezdůvodnému obohacení ze zásahu do osobnosti (dvojnásobek dle § 3004 odst. 2);
-> - **NS sp. zn. 28 Cdo 1234/2020** — k poctivému příjemci a rozsahu vydání;
-> - **NS sp. zn. 33 Cdo 4347/2019** — k nepřikázanému jednatelství;
 > - **SDEU C-200/19** — k souladu s acquis communautaire (bezdůvodné obohacení v unijním právu).
