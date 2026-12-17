@@ -1251,7 +1251,7 @@ Není-li známo místo smrti, má se za to, že nastala v místě nálezu těla;
 
 § 29 upravuje **změnu pohlaví** člověka (tranzice). Je to **jeden z nejdiskutovanějších paragrafů OZ** — v letech 2022—2025 probíhala intenzivní debata o (ne)ústavnosti požadavku **chirurgické změny** pohlaví pro úřední změnu zápisu v matrice.
 
-**Klíčový moment změny** (odst. 1): den uvedený v lékařském potvrzení. Tradičně je to den po dokončení chirurgické přeměny (gender confirming surgery). Po nálezu ÚS Pl. ÚS 52/23 (rok 2024) ovšem požadavek chirurgické sterilizace **odpadl** — již jen identifikace v souladu s pohlavím, posouzená lékařem.
+**Klíčový moment změny** (odst. 1): den uvedený v lékařském potvrzení. Tradičně je to den po dokončení chirurgické přeměny (gender confirming surgery). Po nálezu ÚS Pl. ÚS 52/23 (24. 4. 2024) ovšem požadavek chirurgické sterilizace **odpadl** — věta první odst. 1 (změna pohlaví nastává chirurgickým zákrokem při současném znemožnění reprodukční funkce a přeměně pohlavních orgánů) byla zrušena uplynutím 30. 6. 2025. Zákon nyní obsahuje jen domněnku o dni změny pohlaví podle potvrzení poskytovatele zdravotních služeb; podmínky, za nichž se potvrzení vydává, výslovně neupravuje.
 
 **Účinky** (odst. 2):
 - **Zachování osobního stavu** — kontinuita identity. Změna pohlaví nezakládá novou osobu; rodný list se mění, ale prafty a povinnosti pokračují.

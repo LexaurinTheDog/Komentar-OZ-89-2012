@@ -1023,10 +1023,10 @@ Souhlas k užití podobizny/projevů osobní povahy je vždy odvolatelný, i byl
 | **(d) Vědecký / umělecký účel** § 89 | Akademické studie, fotografická dokumentace dějin, dokumentární filmy |
 | **(e) Zpravodajství** § 89 | Tisk, TV, rozhlas, online média — zpravodajská licence |
 
-**Klíčové: „přiměřeným způsobem"** (§ 89). Výjimka neopravňuje k libovolnému zacházení — i v rámci zpravodajství nelze přesáhnout meze nezbytné pro účel. ÚS opakovaně (analogicky např. IV. ÚS 1378/16 k poskytování osobních údajů o platech zaměstnanců obce) judikuje, že:
+**Klíčové: „přiměřeným způsobem"** (§ 89). Výjimka neopravňuje k libovolnému zacházení — i v rámci zpravodajství nelze přesáhnout meze nezbytné pro účel. NS k tomu dovodil, že i u zpravodajské licence musí zákonný důvod zásahu obstát z hlediska proporcionality a vždy je třeba posoudit přiměřenost se zřetelem ke konkrétním okolnostem uveřejnění — chránit nejen svobodu projevu médií a právo veřejnosti na informace, ale i oprávněné zájmy zobrazené osoby (rozsudek NS ze dne 15. 10. 2019, sp. zn. 25 Cdo 1778/2019, ECLI:CZ:NS:2019:25.CDO.1778.2019.1; obdobně ÚS k vážení veřejného zájmu a soukromí analogicky např. IV. ÚS 1378/16 k poskytování osobních údajů o platech zaměstnanců obce). Z toho plyne:
 - **Klíčový je veřejný zájem** — soukromá zvědavost čtenářů nestačí;
 - **Proporcionalita** — zásah musí být **přiměřený** sledovanému cíli;
-- **Neúčelný senzacionalizmus** je nedovolený (např. zveřejnění fotky obětí dopravní nehody se jmenovkou bez veřejného zájmu).
+- lze dovodit, že ani **neúčelný senzacionalizmus** zpravodajskou licencí krytý není (např. zveřejnění fotky obětí dopravní nehody se jmenovkou bez veřejného zájmu).
 
 **Vzdání se omezeními (§ 90)** — i v případě zákonných výjimek nelze záznam **využít nepřiměřeně v rozporu s oprávněnými zájmy člověka**. To je **klíčový korektiv** — i zpravodajská licence (§ 89) má své meze.
 
