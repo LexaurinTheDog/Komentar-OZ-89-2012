@@ -2266,10 +2266,10 @@ Oddíl 7 (§ 3073—3079) obsahuje zvláštní přechodová pravidla pro závazk
 > **Doktrína klíčová pro praktickou aplikaci**:
 > - **Hulmák, M. a kol.
 
-**: *Občanský zákoník — Velké komentáře (I—VII).* C. H. Beck — vícedílná řada, stěžejní praktický komentář;
+**: *Občanský zákoník V a VI. Závazkové právo. Komentář.* C. H. Beck, 2014 (edice Velké komentáře) — stěžejní praktický komentář k závazkovému právu;
 > - **Lavický, P. a kol.
 
-**: *Občanský zákoník — Beckova edice komentované zákony.* C. H. Beck;
+**: *Občanský zákoník I. Obecná část. Komentář.* C. H. Beck (edice Velké komentáře);
 > - **Švestka, J., Dvořák, J., Fiala, J. a kol.
 
 **: *Občanský zákoník — Komentář.* Wolters Kluwer;

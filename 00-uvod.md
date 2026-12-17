@@ -76,8 +76,8 @@ OZ obsahuje v § 1—14 sadu výkladových pravidel, která ovlivňují interpre
 Pro praktickou aplikaci OZ doporučovaná literatura (chronologicky):
 
 - **Eliáš, K. a kol.:** *Nový občanský zákoník s aktualizovanou důvodovou zprávou.* Sagit, 2012. — Klíčové, protože spoluautoři OZ (zejména prof. Eliáš) zde vykládají, jak ustanovení interpretovat.
-- **Hulmák, M. a kol.:** *Občanský zákoník. Velké komentáře.* C. H. Beck. — Vícedílná řada (závazkové právo, věcná práva, rodinné právo). Stěžejní praktický komentář.
-- **Lavický, P. a kol.:** *Občanský zákoník. Komentář.* C. H. Beck (řada *Beckova edice komentované zákony*). — Druhá hlavní komentátorská řada.
+- **Hulmák, M. a kol.:** *Občanský zákoník V. Závazkové právo. Obecná část (§ 1721–2054). Komentář* a *Občanský zákoník VI. Závazkové právo. Zvláštní část (§ 2055–3014). Komentář.* C. H. Beck, 2014 (edice *Velké komentáře*). — Svazky vícedílné řady k závazkovému právu. Stěžejní praktický komentář.
+- **Lavický, P. a kol.:** *Občanský zákoník I. Obecná část (§ 1–654). Komentář.* C. H. Beck, 2014 a 2022 (edice *Velké komentáře*). — Svazek téže řady k obecné části.
 - **Švestka, J., Dvořák, J., Fiala, J. a kol.:** *Občanský zákoník. Komentář.* Wolters Kluwer. — Bohatě anotován judikaturou a historickými analogiemi.
 - **Melzer, F. — Tégl, P.:** *Občanský zákoník — velký komentář.* Leges. — Důrazně teoretický; obsahuje rozsáhlé srovnávací analýzy s ABGB, BGB, CCQ.
 - **Tichý, L.:** *Obecná část občanského práva.* C. H. Beck. — Učebnice, ale s komentátorským přesahem.

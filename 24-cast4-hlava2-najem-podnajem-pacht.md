@@ -3424,8 +3424,7 @@ Pachtýř nabývá právo k závodu zveřejněním (je-li zapsán v rejstříku)
 > - **NS sp. zn. 26 Cdo 266/2021** — k výpovědi nájmu bytu pro zvlášť závažné porušení (dlouhodobé neplacení nájemného, § 2291);
 > - **NS sp. zn. 26 Cdo 2059/2018** — k zakázaným ujednáním ve smlouvách o nájmu bytu;
 > - **NS sp. zn. 25 Cdo 1999/2022** — k drobným opravám a údržbě bytu (§ 2257 + NV 308/2015);
-> - **NS sp. zn. 26 Cdo 3721/2019** — k rozlišení nájmu a pachtu (rozhodující je hospodářská funkce smlouvy; předmětem pachtu bývá typicky zemědělský pozemek) a k přechodnému § 3074 odst. 1;
-> - **SDEU C-376/14 *C v Bord Pleanála*** — k pojmu „byt" v kontextu EU práva.
+> - **NS sp. zn. 26 Cdo 3721/2019** — k rozlišení nájmu a pachtu (rozhodující je hospodářská funkce smlouvy; předmětem pachtu bývá typicky zemědělský pozemek) a k přechodnému § 3074 odst. 1.
 >
 > **Doktrína**:
 > - Hulmák, M., Křetínský, J. a kol.: *Občanský zákoník VI. Závazkové právo. Komentář.* C. H. Beck;
