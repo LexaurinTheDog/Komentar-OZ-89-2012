@@ -1260,8 +1260,8 @@ Není-li známo místo smrti, má se za to, že nastala v místě nálezu těla;
 - **Otázka dětí** — analogicky k rozvodu; soud rozhodne i bez návrhu o péči.
 
 **Vazba:**
-- ZŘS § 60—61a (řízení o povolení změny pohlaví);
-- Zákon č. 301/2000 Sb. o matrikách (§ 17a a násl. — změna jména po změně pohlaví — zjednodušený postup);
+- zákon č. 373/2011 Sb., o specifických zdravotních službách (§ 21 a násl. — podmínky chirurgických výkonů směřujících ke změně pohlaví); zvláštní soudní řízení o změně pohlaví ZŘS neupravuje (§ 60–61 ZŘS se týkají jiného řízení);
+- Zákon č. 301/2000 Sb. o matrikách (§ 17a — dodatečný záznam o změně pohlaví do knihy narození na základě potvrzení poskytovatele zdravotních služeb);
 - ÚS Pl. ÚS 52/23 — sterilizační požadavek protiústavní (věta první § 29 odst. 1 zrušena uplynutím 30. 6. 2025).
 
 **Důvodová zpráva (sněmovní tisk 362, k § 29 návrhu — dnešní § 29):**
@@ -1316,7 +1316,7 @@ Není-li známo místo smrti, má se za to, že nastala v místě nálezu těla;
 **3. Použitelné právo.**
 - *Komentované ustanovení:* § 29 odst. 1 (den změny pohlaví dle potvrzení poskytovatele) a odst. 2 (zachování osobního stavu a majetkových poměrů; zánik manželství/partnerství; obdobné použití úpravy o rozvedených rodičích, soud rozhodne i bez návrhu o péči).
 - *Související ustanovení téhož zákona:* § 23 (kontinuita osobnosti), § 655 a násl. (manželství), § 906 a násl. (péče po rozvodu — obdobně), § 758 (zánik manželství).
-- *Související předpisy:* ZŘS § 60—61a (řízení); zák. č. 301/2000 Sb. o matrikách (změna zápisu/jména); zák. o specifických zdravotních službách (č. 373/2011 Sb.).
+- *Související předpisy:* zák. č. 301/2000 Sb. o matrikách (změna zápisu/jména); zák. o specifických zdravotních službách (č. 373/2011 Sb.).
 - *Judikatura:* ÚS Pl. ÚS 52/23 (2024) a navazující — k ústavním aspektům § 29 odst. 1 (požadavky na úřední změnu pohlaví).
 
 **4. Subsumpce.** Dnem dle potvrzení nastává změna pohlaví (§ 29 odst. 1). Osobní stav a majetkové poměry zůstávají zachovány (kontinuita), avšak trvající manželství by se stalo stejnopohlavním → dle § 29 odst. 2 zaniká. Ve vztahu k nezletilému dítěti se obdobně použije úprava o rozvedených rodičích; soud i bez návrhu rozhodne o péči.
