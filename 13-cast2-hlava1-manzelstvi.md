@@ -232,7 +232,7 @@ Manželství je heterosexuální trvalý svazek (odst. 1); partnerství je stejn
 - *Komentované ustanovení:* § 656 OZ — manželství vzniká svobodným a úplným souhlasným projevem vůle; obřad je veřejný, slavnostní, za přítomnosti dvou svědků.
 - *Související ustanovení téhož zákona:* § 658 (oddávající orgán); § 659 (otázka oddávajícího a vznik manželství); § 677 (zdánlivé manželství při nesplnění náležitostí, na nichž je nutno bezvýhradně trvat).
 - *Související předpisy:* zákon o matrikách č. 301/2000 Sb.
-- *Judikatura:* obecně — k výkladu projevu vůle srov. přístup NS k souhlasným projevům (např. 26 Cdo 1892/2015 k výkladu projevu vůle); nosný závěr: forma sňatku je konstitutivní náležitostí.
+- *Judikatura:* nosný závěr: forma sňatku je konstitutivní náležitostí.
 
 **4. Subsumpce.** Konsenzus (souhlasná vůle) byl dán, avšak chyběla **forma** — obřad před oddávajícím orgánem (§ 658) a dva svědci. Manželství stojí na kumulaci konsenzu i formy; absence oddávajícího orgánu je nedostatkem náležitosti, na níž je nutno bezvýhradně trvat (§ 677).
 
@@ -317,7 +317,6 @@ Pro vznik manželství musí být současně dán (i) svobodný a úplný souhla
 
 **Judikatura (z místních zdrojů):**
 
-- *NS* [26 Cdo 1892/2015](https://rozhodnuti.nsoud.cz/Judikatura/judikatura_ns.nsf/WebSearch/7AE5AE0C4B0AE721C1257F1D002B36B5?openDocument) — *Dovolání Exekuce Výklad projevu vůle*
 
 #### F. Kazuistika
 
@@ -329,7 +328,7 @@ Pro vznik manželství musí být současně dán (i) svobodný a úplný souhla
 - *Komentované ustanovení:* § 657 (občanský vs. církevní sňatek) a § 658 (oddávající orgán; u církve osoba pověřená oprávněnou církví).
 - *Související ustanovení téhož zákona:* § 666 (osvědčení matriky pro církevní sňatek); § 670 (zákaz kombinace); § 677 odst. 2 (u církevního sňatku je sňatek před orgánem oprávněné církve náležitostí, na níž je nutno bezvýhradně trvat).
 - *Související předpisy:* zákon č. 3/2002 Sb. o církvích a náboženských společnostech (přiznání zvláštního oprávnění k oddávání).
-- *Judikatura:* obecně k výkladu projevu vůle NS 26 Cdo 1892/2015; nosný závěr: u církevního sňatku je oddávající oprávněnou církví konstitutivní.
+- *Judikatura:* nosný závěr: u církevního sňatku je oddávající oprávněnou církví konstitutivní.
 
 **4. Subsumpce.** Sňatek proběhl před církví bez oprávnění k oddávání. Podle § 658 odst. 2 musí jít o osobu pověřenou **oprávněnou** církví. Chybí-li toto oprávnění, není naplněna náležitost dle § 677 odst. 2 — sňatek před orgánem oprávněné církve.
 

@@ -31,7 +31,7 @@ Závěr Hlavy II přináší **dvě úzce propojené kategorie osob soukromého 
 
 - **Status je relativní** (per transakce) — tatáž osoba může být v jedné transakci spotřebitelem (kupuje doma chleba) a v jiné podnikatelem (koupí materiál pro svou živnost).
 - **Posuzuje se podle účelu konkrétního jednání**: pokud advokát kupuje knihu pro svou kancelář — není spotřebitel; pokud kupuje detektivku domů — je spotřebitel.
-- **Není rozhodující subjektivní deklarace** — důležitý je objektivní účel transakce. Pokud podnikatel vědomě klame o své povaze, je vázán jako podnikatel; pokud spotřebitel klame, ztrácí ochranu (NS 33 Cdo 1985/2018).
+- **Není rozhodující subjektivní deklarace** — důležitý je objektivní účel transakce. Pokud podnikatel vědomě klame o své povaze, je vázán jako podnikatel; pokud spotřebitel klame, ztrácí ochranu. [NEOVĚŘENO – judikatura k tvrzení nedohledána]
 
 **Hraniční případy:**
 
@@ -160,7 +160,7 @@ Závěr Hlavy II přináší **dvě úzce propojené kategorie osob soukromého 
 
 #### G. Protiargumenty a rizika
 
-- *Protiargument „podepsaná deklarace zavazuje".* Prodávající namítne, že paní N. svým podpisem deklarovala podnikatelský účel. Neutralizace: status spotřebitele se posuzuje objektivně (§ 419 ve spojení s judikaturou — viz NS 33 Cdo 1985/2018 ohledně klamavé deklarace); předtištěná formulace podnikatele nemůže být na úkor spotřebitele a v pochybnostech se vykládá v jeho prospěch (§ 1812 odst. 1).
+- *Protiargument „podepsaná deklarace zavazuje".* Prodávající namítne, že paní N. svým podpisem deklarovala podnikatelský účel. Neutralizace: status spotřebitele se posuzuje objektivně (§ 419); předtištěná formulace podnikatele nemůže být na úkor spotřebitele a v pochybnostech se vykládá v jeho prospěch (§ 1812 odst. 1).
 - *Protiargument smíšeného účelu.* Pokud by vůz sloužil i podnikání, lze tvrdit ztrátu ochrany. Neutralizace testem zanedbatelnosti dle Gruber C-464/01 — dokud profesní využití není převažující, spotřebitelská povaha trvá.
 - *Slabé místo.* Důkazní břemeno o objektivním účelu spočívá zčásti na spotřebiteli; chybí-li listinné doklady o soukromém užití, je pozice slabší. Vhodné zajistit svědectví, evidenci jízd, absenci odpočtu DPH.
 

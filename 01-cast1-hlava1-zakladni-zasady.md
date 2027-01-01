@@ -496,7 +496,7 @@ V praxi platí: porušení veřejnoprávní povinnosti nezpůsobuje samo o sobě
 **Praktický dopad:**
 
 § 2 dává soudci **silnou interpretační autoritu** — může se odchýlit od doslovného výkladu, pokud by vedl k absurdnímu nebo nespravedlivému výsledku. To má řadu projevů v judikatuře NS, zejména:
-- u promlčení (NS 31 Cdo 4831/2017 — zohlednění principu poctivosti při výkladu počátku promlčecí lhůty);
+- u promlčení (zohlednění principu poctivosti při výkladu počátku promlčecí lhůty) [NEOVĚŘENO – judikatura k tvrzení nedohledána];
 - u smluvních pokut (úprava výše vzhledem k důsledkům);
 - u nájmu bytu (extenzivní výklad ochrany nájemce).
 
