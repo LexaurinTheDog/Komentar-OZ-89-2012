@@ -2351,7 +2351,7 @@ Vlastník se brání vindikační žalobou na vydání neprávem zadržené věc
 
 **§ 1045**:
 - (1) **Věc, která nikomu nepatří**, lze přivlastnit (kromě zákonných výjimek). **Movitá věc opuštěná** (*derelictio*) — nikomu nepatří;
-- (2) **Opuštěná nemovitost → vlastnictví státu** (kogentně, ÚS Pl. ÚS 9/15 — sporná otázka).
+- (2) **Opuštěná nemovitost → vlastnictví státu** (kogentně, § 1050 odst. 2 — sporná otázka).
 
 **§ 1046—1049 — Zvířata**:
 - **Divoké zvíře** je bez pána, dokud na svobodě;
